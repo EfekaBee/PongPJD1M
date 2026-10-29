@@ -60,7 +60,18 @@
                     "isPartOfComposite": false
                 },
                 {
-                    "name": "1D Axis",
+                    "name": "",
+                    "id": "ab686f05-af6b-41f9-81c3-b622ca46e154",
+                    "path": "<XInputController>/buttonSouth",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Dash",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "Default",
                     "id": "d6efb5dc-c479-491b-bf4a-01812150fdc1",
                     "path": "1DAxis",
                     "interactions": "",
@@ -93,7 +104,7 @@
                     "isPartOfComposite": true
                 },
                 {
-                    "name": "1D Axis",
+                    "name": "Arrows",
                     "id": "6e0be5a6-5571-41fd-a87c-f73729f1be41",
                     "path": "1DAxis",
                     "interactions": "",
@@ -118,6 +129,39 @@
                     "name": "positive",
                     "id": "ea99e182-2d04-45f1-b1d6-2dfbfe0def5c",
                     "path": "<Keyboard>/downArrow",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "Xbox",
+                    "id": "248f943d-dfa4-425d-9a78-4d3ef1b598d9",
+                    "path": "1DAxis",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": true,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "negative",
+                    "id": "6ffa72aa-3eec-4e3a-a911-caa532cee265",
+                    "path": "<Gamepad>/dpad/up",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "positive",
+                    "id": "d57d559a-8cdc-4067-acc3-6ed05a917b92",
+                    "path": "<Gamepad>/dpad/down",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
