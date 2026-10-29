@@ -301,7 +301,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 43
+    y: 0
     width: 1920
     height: 36
   m_SerializedDataModeController:
@@ -569,7 +569,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 634
+    y: 579
     width: 1466
     height: 352
   m_SerializedDataModeController:
@@ -620,11 +620,7 @@ MonoBehaviour:
     - m_rawData: 568105584918842760
     m_LastClickedID:
       m_rawData: 568105584918842760
-    m_ExpandedIDs:
-    - m_rawData: 568105589213755504
-    - m_rawData: 0
-    - m_rawData: 568105584918842760
-    - m_rawData: 568105587066273791
+    m_ExpandedIDs: []
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -656,9 +652,7 @@ MonoBehaviour:
     m_SelectedIDs: []
     m_LastClickedID:
       m_rawData: 0
-    m_ExpandedIDs:
-    - m_rawData: 0
-    - m_rawData: 568105584918842760
+    m_ExpandedIDs: []
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -743,8 +737,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Inspector\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1467
-    y: 79
+    x: 1468
+    y: 24
     width: 452
     height: 907
   m_SerializedDataModeController:
@@ -798,7 +792,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 79
+    y: 24
     width: 362
     height: 529
   m_SerializedDataModeController:
@@ -871,8 +865,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Scene\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 363
-    y: 79
+    x: 364
+    y: 24
     width: 1102
     height: 529
   m_SerializedDataModeController:
@@ -1351,7 +1345,7 @@ MonoBehaviour:
   m_Position:
     m_Target: {x: -2.420579, y: 0.6430413, z: 0.020789012}
     speed: 2
-    m_Value: {x: -1.8034835, y: 0.71966964, z: 0.024200028}
+    m_Value: {x: -2.420579, y: 0.6430413, z: 0.020789012}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1404,7 +1398,7 @@ MonoBehaviour:
   m_Size:
     m_Target: 7.92105
     speed: 2
-    m_Value: 7.5799522
+    m_Value: 7.92105
   m_Ortho:
     m_Target: 1
     speed: 2

@@ -1,0 +1,11 @@
+Library/
+
+Logs/
+
+Temp/
+
+.vscode/
+
+Assembly-CSharp.csproj
+
+PongPJD1M.slnx
