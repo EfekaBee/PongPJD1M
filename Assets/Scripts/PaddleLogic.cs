@@ -1,3 +1,5 @@
+using System;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -11,12 +13,15 @@ public class PaddleLogic : MonoBehaviour
     [Range(1, 20)] public float speed = 5;
 
     [Header("Propriedades do dash")]
-    [Range(1, 100)] public float dashForce = 1;
-    [Range(0.1f, 5)] public float dashMaxTime = 0.5f;
+    [Range(1, 500)] public float dashForce = 1;
+
     [Range(0.1f, 5)] public float dashMaxCooldown = 0.5f;
+
+    private float axisLimit = 3.5f;
 
     // Valores para o Update()
     private float axisDirection = 0;
+    private float dashMaxTime = 0.1f;
     private float dashCooldown = 0;
     private float dashTime = 0;
 
@@ -25,12 +30,12 @@ public class PaddleLogic : MonoBehaviour
     private bool isDashing = false;
 
     // Objetos
-    private HudLogic hud;
     private GameObject ball;
+    private GameManager gameManager;
 
     void Start()
     {
-        
+        ball = GameObject.FindWithTag("ball");
     }
 
     private void OnMove(InputValue value)
@@ -50,6 +55,26 @@ public class PaddleLogic : MonoBehaviour
 
     void Update()
     {
+        if (useCPU)
+        {
+            float xDistance = MathF.Abs(transform.position.x - ball.transform.position.x);
+            if (xDistance < 10)
+            {
+                if (transform.position.y > ball.transform.position.y)
+                {
+                    axisDirection = -1;
+                } 
+                else
+                {
+                    axisDirection = 1;
+                }
+            }
+            else
+            {
+                axisDirection = 0;
+            }
+        }
+
         // Movement System
         if (axisDirection > 0 && canMove)
         {
@@ -91,6 +116,16 @@ public class PaddleLogic : MonoBehaviour
         else if (dashCooldown > 0)
         {
             dashCooldown -= Time.deltaTime;
+        }
+
+        // Limits
+        if (transform.position.y > axisLimit)
+        {
+            transform.position = new Vector3(transform.position.x, axisLimit, transform.position.z);
+        }
+        else if (transform.position.y < -axisLimit)
+        {
+            transform.position = new Vector3(transform.position.x, -axisLimit, transform.position.z);
         }
     }
 }
