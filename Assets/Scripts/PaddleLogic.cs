@@ -10,7 +10,7 @@ public class PaddleLogic : MonoBehaviour
     public bool canDash = true;
     public bool canMove = true;
     public bool useCPU = false;
-    [Range(1, 20)] public float speed = 5;
+    public float speed = 5;
 
     [Header("Propriedades do dash")]
     [Range(1, 500)] public float dashForce = 1;
@@ -31,11 +31,10 @@ public class PaddleLogic : MonoBehaviour
 
     // Objetos
     private GameObject ball;
-    private GameManager gameManager;
 
     void Start()
     {
-        ball = GameObject.FindWithTag("ball");
+        ball = GameObject.FindWithTag("Ball");
     }
 
     private void OnMove(InputValue value)
@@ -58,7 +57,7 @@ public class PaddleLogic : MonoBehaviour
         if (useCPU)
         {
             float xDistance = MathF.Abs(transform.position.x - ball.transform.position.x);
-            if (xDistance < 10)
+            if (xDistance < 5)
             {
                 if (transform.position.y > ball.transform.position.y)
                 {
@@ -67,6 +66,15 @@ public class PaddleLogic : MonoBehaviour
                 else
                 {
                     axisDirection = 1;
+                }
+
+                if (xDistance < 2)
+                {
+                    if (dashCooldown <= 0 && !isDashing && canDash && isMoving)
+                    {
+                        isDashing = true;
+                        dashTime = dashMaxTime;
+                    }
                 }
             }
             else

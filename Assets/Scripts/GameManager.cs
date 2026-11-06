@@ -1,23 +1,35 @@
+using System.Runtime.CompilerServices;
 using TMPro;
 using UnityEngine;
 
 public class GameManager : MonoBehaviour
 {
-    [SerializeField] private int bluePaddleScore;
-    [SerializeField] private int redPaddleScore;
-    [SerializeField] private int touchTimes;
+    private int bluePaddleScore;
+    private int redPaddleScore;
+    private int touchTimes;
 
-    [SerializeField] private TextMeshProUGUI bluePaddleTextScore;
-    [SerializeField] private TextMeshProUGUI redPaddleTextScore;
-    [SerializeField] private TextMeshProUGUI touchTextTimes;
+    private BallLogic ballLogic;
+    private PaddleLogic bluePaddle;
+    private PaddleLogic redPaddle;
+
+    private TextMeshProUGUI bluePaddleTextScore;
+    private TextMeshProUGUI redPaddleTextScore;
+    private TextMeshProUGUI touchTextTimes;
+
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        bluePaddleTextScore = GameObject.Find("bluePaddlePoints").GetComponent<TextMeshProUGUI>();
-        redPaddleTextScore = GameObject.Find("redPaddleTextScore").GetComponent<TextMeshProUGUI>();
+        bluePaddleTextScore = GameObject.Find("BluePaddlePoints").GetComponent<TextMeshProUGUI>();
+        redPaddleTextScore = GameObject.Find("RedPaddlePoints").GetComponent<TextMeshProUGUI>();
 
         touchTextTimes = GameObject.Find("TouchTimes").GetComponent<TextMeshProUGUI>();
+
+        // Objetos
+        ballLogic = GameObject.FindWithTag("Ball").GetComponent<BallLogic>();
+        bluePaddle = GameObject.FindWithTag("BluePaddle").GetComponent<PaddleLogic>();
+        redPaddle = GameObject.FindWithTag("redPaddle").GetComponent<PaddleLogic>();
     }
 
     public void AddPoint(bool isRedPaddle)
@@ -25,20 +37,48 @@ public class GameManager : MonoBehaviour
         if (isRedPaddle)
         {
             redPaddleScore++;
+            redPaddleTextScore.text = redPaddleScore.ToString();
         }
         else
         {
             bluePaddleScore++;
+            bluePaddleTextScore.text = bluePaddleScore.ToString();
         }
+
+        ResetTouch();
     }
 
     public void AddTouch()
     {
         touchTimes++;
+        touchTextTimes.text = touchTimes.ToString();
     }
 
-    // Update is called once per frame
-    void Update()
-    { 
+    public void ResetTouch()
+    {
+        touchTimes = 0;
+        touchTextTimes.text = touchTimes.ToString();
     }
+
+    /*public void ResetSpeed()
+    {
+        redPaddle.speed -= maxAccelerationApplied;
+        bluePaddle.speed -= maxAccelerationApplied;
+        ballLogic.speed -= maxAccelerationApplied;
+
+        maxAccelerationApplied = 0;
+    }
+
+    void Update()
+    {
+        float newAcceleration = acceleration * Time.deltaTime;
+
+        maxAccelerationApplied += newAcceleration;
+
+        //redPaddle.speed += newAcceleration;
+        //bluePaddle.speed += newAcceleration;
+        ballLogic.speed += newAcceleration;
+
+        print(newAcceleration);
+    }*/
 }

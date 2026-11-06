@@ -3,7 +3,7 @@
     "name": "PlayerControls",
     "maps": [
         {
-            "name": "Player",
+            "name": "Player1",
             "id": "f37cd8fd-8a3f-4a3e-adba-d0b357934fdd",
             "actions": [
                 {
@@ -30,39 +30,6 @@
                     "name": "",
                     "id": "d1e3277e-6ca2-4954-a2ab-b6c28ca9df70",
                     "path": "<Keyboard>/shift",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Dash",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "221c605e-8211-45eb-a8a3-4a971f267c8f",
-                    "path": "<Keyboard>/space",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Dash",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "bd674f32-650d-486d-a6a7-4ca4a7508d2b",
-                    "path": "<Keyboard>/z",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Dash",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "ab686f05-af6b-41f9-81c3-b622ca46e154",
-                    "path": "<XInputController>/buttonSouth",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -102,10 +69,47 @@
                     "action": "Move",
                     "isComposite": false,
                     "isPartOfComposite": true
+                }
+            ]
+        },
+        {
+            "name": "Player2",
+            "id": "8b7776de-6a5b-4720-b0a9-39c329a96860",
+            "actions": [
+                {
+                    "name": "Dash",
+                    "type": "Button",
+                    "id": "ef6d572c-df8b-4a17-a91b-92ef01e73001",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
                 },
                 {
-                    "name": "Arrows",
-                    "id": "6e0be5a6-5571-41fd-a87c-f73729f1be41",
+                    "name": "Move",
+                    "type": "Value",
+                    "id": "f933485e-5e4c-42c2-bdff-b4ea0bdf4b1e",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "7fe41689-fc67-42e8-a008-2406ad9ec24e",
+                    "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Dash",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "Default",
+                    "id": "e81c7a6b-6406-4514-974a-a3dba46ff566",
                     "path": "1DAxis",
                     "interactions": "",
                     "processors": "",
@@ -116,7 +120,7 @@
                 },
                 {
                     "name": "negative",
-                    "id": "07daba32-a73b-4bbb-8c49-a2411de387e1",
+                    "id": "7aa41a0e-73ce-4deb-8d52-02f8c9214ded",
                     "path": "<Keyboard>/upArrow",
                     "interactions": "",
                     "processors": "",
@@ -127,41 +131,8 @@
                 },
                 {
                     "name": "positive",
-                    "id": "ea99e182-2d04-45f1-b1d6-2dfbfe0def5c",
+                    "id": "dc35c957-2541-4890-9e78-c60e71248588",
                     "path": "<Keyboard>/downArrow",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Move",
-                    "isComposite": false,
-                    "isPartOfComposite": true
-                },
-                {
-                    "name": "Xbox",
-                    "id": "248f943d-dfa4-425d-9a78-4d3ef1b598d9",
-                    "path": "1DAxis",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Move",
-                    "isComposite": true,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "negative",
-                    "id": "6ffa72aa-3eec-4e3a-a911-caa532cee265",
-                    "path": "<Gamepad>/dpad/up",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Move",
-                    "isComposite": false,
-                    "isPartOfComposite": true
-                },
-                {
-                    "name": "positive",
-                    "id": "d57d559a-8cdc-4067-acc3-6ed05a917b92",
-                    "path": "<Gamepad>/dpad/down",
                     "interactions": "",
                     "processors": "",
                     "groups": "",

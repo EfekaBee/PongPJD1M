@@ -301,7 +301,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 43
+    y: 0
     width: 1920
     height: 36
   m_SerializedDataModeController:
@@ -621,10 +621,8 @@ MonoBehaviour:
     m_LastClickedID:
       m_rawData: 568105584918843170
     m_ExpandedIDs:
-    - m_rawData: 568105589213755008
     - m_rawData: 0
-    - m_rawData: 568105584918843068
-    - m_rawData: 568105587066273791
+    - m_rawData: 568105584918843070
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -658,7 +656,7 @@ MonoBehaviour:
       m_rawData: 0
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 568105584918843068
+    - m_rawData: 568105584918843070
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -745,8 +743,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Inspector\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1467
-    y: 79
+    x: 1468
+    y: 24
     width: 452
     height: 907
   m_SerializedDataModeController:
@@ -800,7 +798,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 79
+    y: 24
     width: 362
     height: 529
   m_SerializedDataModeController:
@@ -821,10 +819,9 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs:
-      - m_rawData: 568105584918842764
+      m_SelectedIDs: []
       m_LastClickedID:
-        m_rawData: 568105584918842764
+        m_rawData: 0
       m_ExpandedIDs:
       - m_rawData: 568105589213756042
       m_RenameOverlay:
@@ -1464,8 +1461,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Game\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 363
-    y: 79
+    x: 364
+    y: 24
     width: 1102
     height: 529
   m_SerializedDataModeController:
@@ -1570,7 +1567,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 634
+    y: 579
     width: 1466
     height: 352
   m_SerializedDataModeController:
