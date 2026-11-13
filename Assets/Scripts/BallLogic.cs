@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class BallLogic : MonoBehaviour
@@ -5,6 +6,7 @@ public class BallLogic : MonoBehaviour
     public float speed = 1;
 
     private Rigidbody2D rigid;
+    private SpriteRenderer renderer;
 
     private Vector2 direction = Vector2.zero;
 
@@ -13,9 +15,10 @@ public class BallLogic : MonoBehaviour
     private void Start()
     {
         rigid = GetComponent<Rigidbody2D>();
+        renderer = GetComponent<SpriteRenderer>();
         gameManager = GameObject.FindWithTag("GameController").GetComponent<GameManager>();
 
-        Launch();
+        StartCoroutine(playBallAnimation());
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
@@ -35,7 +38,26 @@ public class BallLogic : MonoBehaviour
     {
         transform.Rotate(Vector3.zero);
         transform.position = new Vector3(0, 0, -1);
+        rigid.linearVelocity = Vector2.zero;
+
+        StartCoroutine(playBallAnimation());
         //gameManager.ResetSpeed();
+    }
+
+    private IEnumerator playBallAnimation()
+    {
+        renderer.enabled = true;
+        yield return new WaitForSeconds(0.5f);
+        renderer.enabled = false;
+        yield return new WaitForSeconds(0.5f);
+        renderer.enabled = true;
+        yield return new WaitForSeconds(0.5f);
+        renderer.enabled = false;
+        yield return new WaitForSeconds(0.5f);
+        renderer.enabled = true;
+        yield return new WaitForSeconds(0.5f);
+
+        Launch();
     }
 
     private void Launch()

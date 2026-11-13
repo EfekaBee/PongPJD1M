@@ -359,7 +359,7 @@ GameObject:
   - component: {fileID: 347403578}
   m_Layer: 0
   m_Name: Background
-  m_TagString: Untagged
+  m_TagString: RedPaddle
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -825,9 +825,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5400d9b15fe3db249ad187b8f870b898, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  bluePaddleScore: 0
-  redPaddleScore: 0
-  touchTimes: 0
 --- !u!1 &935755974
 GameObject:
   m_ObjectHideFlags: 0
@@ -1191,7 +1188,7 @@ Transform:
   m_GameObject: {fileID: 1413570222}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -6.82, y: -0.04, z: -1}
+  m_LocalPosition: {x: -7, y: 0, z: -1}
   m_LocalScale: {x: 2.3, y: 2.3, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1642,7 +1639,7 @@ Transform:
   m_GameObject: {fileID: 1571900611}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 6.91, y: -0, z: -1}
+  m_LocalPosition: {x: 7, y: -0, z: -1}
   m_LocalScale: {x: 2.3, y: 2.3, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1662,7 +1659,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PaddleLogic
   canDash: 1
   canMove: 1
-  useCPU: 0
+  useCPU: 1
   speed: 2.5
   dashForce: 400
   dashMaxCooldown: 0.5

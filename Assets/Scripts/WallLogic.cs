@@ -15,7 +15,7 @@ public class WallLogic : MonoBehaviour
     {
         if (collision.gameObject.tag == "Ball")
         {
-            ballLogic.Reset();
+            gameManager.ResetGameObjects();
             gameManager.AddPoint(CompareTag("BluePaddleWall"));
         }
     }

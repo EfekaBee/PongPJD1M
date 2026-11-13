@@ -4,10 +4,12 @@ using UnityEngine;
 
 public class GameManager : MonoBehaviour
 {
+    // Countings
     private int bluePaddleScore;
     private int redPaddleScore;
     private int touchTimes;
 
+    // Objects
     private BallLogic ballLogic;
     private PaddleLogic bluePaddle;
     private PaddleLogic redPaddle;
@@ -15,8 +17,6 @@ public class GameManager : MonoBehaviour
     private TextMeshProUGUI bluePaddleTextScore;
     private TextMeshProUGUI redPaddleTextScore;
     private TextMeshProUGUI touchTextTimes;
-
-
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -29,7 +29,8 @@ public class GameManager : MonoBehaviour
         // Objetos
         ballLogic = GameObject.FindWithTag("Ball").GetComponent<BallLogic>();
         bluePaddle = GameObject.FindWithTag("BluePaddle").GetComponent<PaddleLogic>();
-        redPaddle = GameObject.FindWithTag("redPaddle").GetComponent<PaddleLogic>();
+        redPaddle = GameObject.FindWithTag("RedPaddle").GetComponent<PaddleLogic>();
+        //print(redPaddle);
     }
 
     public void AddPoint(bool isRedPaddle)
@@ -48,6 +49,11 @@ public class GameManager : MonoBehaviour
         ResetTouch();
     }
 
+    private void TouchNumberAnimation()
+    {
+        
+    }
+
     public void AddTouch()
     {
         touchTimes++;
@@ -58,6 +64,13 @@ public class GameManager : MonoBehaviour
     {
         touchTimes = 0;
         touchTextTimes.text = touchTimes.ToString();
+    }
+
+    public void ResetGameObjects()
+    {
+        ballLogic.Reset();
+        bluePaddle.Reset();
+        redPaddle.Reset();
     }
 
     /*public void ResetSpeed()

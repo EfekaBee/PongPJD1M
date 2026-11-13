@@ -37,6 +37,11 @@ public class PaddleLogic : MonoBehaviour
         ball = GameObject.FindWithTag("Ball");
     }
 
+    public void Reset()
+    {
+        transform.localPosition = new Vector3(transform.localPosition.x, 0, -1);
+    }
+
     private void OnMove(InputValue value)
     {
         axisDirection = -value.Get<float>();
