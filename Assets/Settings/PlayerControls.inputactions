@@ -29,7 +29,7 @@
                 {
                     "name": "",
                     "id": "d1e3277e-6ca2-4954-a2ab-b6c28ca9df70",
-                    "path": "<Keyboard>/shift",
+                    "path": "<Keyboard>/leftShift",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -99,7 +99,7 @@
                 {
                     "name": "",
                     "id": "7fe41689-fc67-42e8-a008-2406ad9ec24e",
-                    "path": "<Keyboard>/space",
+                    "path": "<Keyboard>/rightShift",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
